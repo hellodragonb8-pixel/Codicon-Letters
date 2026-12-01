@@ -39,7 +39,7 @@ PROMPT:
 
 Icons: [Codicons](https://github.com/microsoft/vscode-codicons) by Microsoft, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The outlines in `codicons.json` were converted from the Codicons font.
 
-Pixel font designed by Nina Shahriaree
+Customize font designed by Nina Shahriaree
 
 ## License
 
