@@ -44,5 +44,5 @@ Pixel font designed by Nina Shahriaree
 ## License
 
 - Code: MIT, see `LICENSE`.
-- Customize font (`font/letters.json`): SIL Open Font License 1.1, with the Reserved Font Name "Customize". See `font/OFL.txt`.
+- Customize font (`font/letters.json`): SIL Open Font License 1.1 by Nina Shahriaree
 - Icons (`codicons.json`): Codicons by Microsoft, CC BY 4.0.
