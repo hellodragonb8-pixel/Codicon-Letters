@@ -6,6 +6,8 @@
 
 One type family with inputs and outputs: Express what you want to say with letters built from VS Code codicons, then save a PNG, download a font, or save a GIF of your animation.
 
+![Animated demo cycling through “MAKE YOUR MARK”, “PRESS START” and “SAY HELLO” above “WITH CODICONS”, rendered live as each phrase is typed](images/typing-demo.gif)
+
 ## Features
 
 - Uppercase letters A–Z 
