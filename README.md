@@ -2,9 +2,6 @@
 
 
 
-# Codicon Letters
-
-
 ![Animated demo cycling through “MAKE YOUR MARK”, “PRESS START” and “SAY HELLO” above “WITH CODICONS”, rendered live as each phrase is typed](images/typing-demo.gif)
 
 ## Features
